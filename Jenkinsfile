@@ -9,7 +9,7 @@ pipeline{
     stages{
         stage('build docker image'){
             steps{
-                bat 'docker build -t %IMAGE_NAME%:%IMGAE_TAG% .'
+                bat 'docker build -t %IMAGE_NAME%:%IMAGE_TAG% .'
 
 
             }

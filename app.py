@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Welcome to Jenkins Docker Practice Project  !"
+    return "Welcome to Jenkins Docker Practice!"
 
 @app.route('/health')
 def health():
